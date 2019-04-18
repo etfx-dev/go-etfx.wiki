@@ -25,7 +25,7 @@ To be filled
 
 ### Reward Mechanism
 
-To be filled
+Rewards start at 20 etfx and are decreasing by one every 5 000 000 blocks till it gets to 10 etfx. It will not change anymore after this. Code for reward calculation can be found [here](https://github.com/etfx-dev/go-etfx/blob/master/consensus/ethash/consensus.go) in accumulateRewards method.
 
 ## Hardware requirement
 
